@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grand Hotel | Signature Recipes</title>
+    <link rel="icon" href="assets/logo-grand-hotel.jpg" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .main-footer{
+            padding: 30px 0;
+            text-align: center;
+            background: #2c3e50;
+            color: white;
+            margin-top: 53px; 
+        }
+    </style>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Grand Hotel <span>Kitchen</span></div>
+            <h1>Contact Our Concierge</h1>
+        </nav>
+    </header>
+
+    <main class="content-container">
+        <p style="align-items: center; text-align: center; margin-top: 60px; font-size: large;">
+            Experience world-class service. Reach out for reservations or culinary inquiries.
+        </p>
+        
+    
+        <section class="contact-section">
+            <div class="contact-wrapper">
+                <form id="hotel-contact-form">
+                    <div class="form-group">
+                        <label for="name">Full Name:</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                    </div>
+    
+                    <div class="form-group">
+                        <label for="email">Email Address:</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    </div>
+    
+                    <div class="form-group">
+                        <label for="subject">Inquiry Type:</label>
+                        <select id="subject" name="subject">
+                            <option value="reservation">Table Reservation</option>
+                            <option value="recipe">Recipe Inquiry</option>
+                            <option value="catering">Event Catering</option>
+                            <option value="feedback">Feedback</option>
+                        </select>
+                    </div>
+    
+                    <div class="form-group">
+                        <label for="message">Message:</label>
+                        <textarea id="message" name="message" placeholder="How can we assist you today?"></textarea>
+                    </div>
+    
+                    <button type="submit" class="btn">Send Request</button>
+                </form>
+    
+                <div class="contact-info">
+                    <br>
+                    <h2>Visit Us</h2>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Grand Luxury Ave, Royal City</p>
+                    <p><i class="fas fa-phone"></i> +1 (555) 000-HOTEL</p>
+                    <p><i class="fas fa-envelope"></i> concierge@grandhotel.com</p>
+                    <br>
+                    <hr>
+                    <br>
+                    <h2>Connect With Our Chefs</h2>
+                    <div class="social-icons">
+                        <a href="#" class="icon-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="icon-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="icon-link"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2025 Grand Hotel | All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

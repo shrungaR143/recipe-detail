@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Grand Hotel | Signature Recipes</title>
+        <link rel="icon" href="assets/logo-grand-hotel.jpg" type="image/x-icon">
+        <link rel="stylesheet" href="styles.css">
+        <script src="script.js" defer></script>
+    </head>
+    
+    <body>
+        <header>
+            <nav>
+                <div class="logo">Grand Hotel <span>Kitchen</span></div>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="submit-recipe.html">Submit-Recipe</a></li> 
+                    <li><a href="auth.html">Account</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main class="categories-page">
+
+            <div class="search-container" id="search-bar">
+                <input type="text" id="recipeSearch" placeholder="Enter dish name (e.g., Vanilla Shake)...">
+                <button onclick="redirectToDish()" class="search-btn">Find Recipe</button>
+            </div>
+            
+            <div class="quick-links">
+                <span>Jump to: </span>
+                <a href="categories.html#main-course" class="filter-link">#Main Course</a>
+                <a href="categories.html#desserts" class="filter-link">#Desserts</a>
+                <a href="categories.html#shakes" class="filter-link">#Shakes</a>
+            </div>
+            <br>
+
+            <section class="category-nav">
+                <h2>Browse by Course</h2>
+                <div class="anchor-links">
+                    <a href="#starters" class="anchor-btn">Starters</a>
+                    <a href="#appetizers" class="anchor-btn">Appetizers</a>
+                    <a href="#main-course" class="anchor-btn">Main Course</a>
+                    <a href="#desserts" class="anchor-btn">Desserts</a>
+                    <a href="#drinks" class="anchor-btn">Signature Drinks</a>
+                    <a href="#shakes" class="anchor-btn">Shakes & Smoothies</a>
+                </div>
+            </section>          
+
+            <section id="starters" class="category-section">
+                <div class="section-header">
+                    <h3>Starters</h3>
+                    <p>Light bites to awaken your palate.</p>
+                </div>
+                
+                <div class="recipe-grid">
+                    <div class="card" id="veg-soup">
+                        <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=500&q=60" alt="Vegetable Soup">
+                        <div class="card-content">
+                            <div class="card-header">
+                                <h3>Grand Vegetable Soup</h3>
+                                <button class="favorite-btn" onclick="toggleFavorite(this)">❤</button>
+                            </div>
+                            <p>Category: Starters • 20 mins</p>
+                            <a href="recipe-detail.html?id=veg-soup" class="btn">View Recipe</a>
+                        </div>
+                    </div>
+            
+                    <div class="card" id="french-fries">
+                        <img src="https://images.pexels.com/photos/1583884/pexels-photo-1583884.jpeg?auto=compress&cs=tinysrgb&w=800" alt="French Fries">
+                        <div class="card-content">
+                            <div class="card-header">
+                                <h3>Triple-Cooked Fries</h3>
+                                <button class="favorite-btn" onclick="toggleFavorite(this)">❤</button>
+                            </div>
+                            <p>Category: Starters • 15 mins</p>
+                            <a href="recipe-detail.html?id=french-fries" class="btn">View Recipe</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="appetizers" class="category-section">
+                <div class="section-header">
+                    <h3>Appetizers</h3>
+                    <p>Start your five-star experience.</p>
+                </div>
+                <div class="recipe-grid" id="paneer-tikka">
+                    <div class="card">
+                        <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=800&q=80" alt="Paneer Tikka">
+                        <div class="card-content">
+                            <div class="card-header">
+                                <h3>Clay Oven Paneer Tikka</h3>
+                                <button class="favorite-btn" onclick="toggleFavorite(this)">❤</button>
+                            </div>
+                            <p>Category: Appetizer • 30 mins</p>
+                            <a href="recipe-detail.html?id=paneer-tikka" class="btn">View Recipe</a>
+                        </div>
+                    </div>
+            
+                    <div class="card" id="bruschetta">
+                        <img src="https://images.unsplash.com/photo-1506280754576-f6fa8a873550?auto=format&fit=crop&w=800&q=80" alt="Bruschetta">
+                        <div class="card-content">
+                            <div class="card-header">
+                                <h3>Tomato Basil Bruschetta</h3>
+                                <button class="favorite-btn" onclick="toggleFavorite(this)">❤</button>
+                            </div>
+                            <p>Category: Appetizer • 15 mins</p>
+                            <a href="recipe-detail.html?id=bruschetta" class="btn">View Recipe</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="main-course" class="category-section">
+                <div class="section-header">
+                    <h3>Main Course</h3>
+                    <p>Hearty signatures from our Executive Chef.</p>
+                </div>
+                <div class="recipe-grid">
+                    <div class="card" id="roast-chicken">
+                        <img src="https://images.unsplash.com/photo-1598103442097-8b74394b95c6?auto=format&fit=crop&w=800&q=80" alt="Herb-Roasted Chicken">
+                        <div class="card-content">
+                            <div class="card-header">
+                                <h3>Herb-Roasted Chicken</h3>
+                                <button class="favorite-btn" onclick="toggleFavorite(this)">❤</button>
+                            </div>
+                            <p>Category: Main Course • 1h 15m</p>
+                            <a href="recipe-detail.html?id=roast-chicken" class="btn">View Recipe</a>
+                        </div>
+                    </div>
+            
+                    <div class="card" id="veg-biryani">
+                        <img src="https://images.pexels.com/photos/7394819/pexels-photo-7394819.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Veg Biryani">
+                        <div class="card-content">                      
+                            <div class="card-header">
+                                <h3>Royal Veg Biryani</h3>
+                                <button class="favorite-btn" onclick="toggleFavorite(this)">❤</button>
+                            </div>
+                            <p>Category: Main Course • 45 mins</p>
+                            <a href="recipe-detail.html?id=veg-biryani" class="btn">View Recipe</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="desserts" class="category-section">
+                <div class="section-header">
+                    <h3>Exquisite Desserts</h3>
+                    <p>A sweet conclusion to your meal.</p>
+                </div>
+                <div class="recipe-grid">
+                    <div class="card" id="choco-lava">
+                        <img src="https://images.unsplash.com/photo-1624353365286-3f8d62daad51?auto=format&fit=crop&w=800&q=80" alt="Choco Lava Cake">
+                        <div class="card-content">
+                            <div class="card-header">
+                                <h3>Molten Choco Lava Cake</h3>
+                                <button class="favorite-btn" onclick="toggleFavorite(this)">❤</button>
+                            </div>
+                            <p>Category: Dessert • 20 mins</p>
+                            <a href="recipe-detail.html?id=choco-lava" class="btn">View Recipe</a>
+                        </div>
+                    </div>
+            
+                    <div class="card" id="cocktail-icecream">
+                        <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=800&q=80" alt="Cocktail Ice Cream">                        
+                        <div class="card-content">
+                            <div class="card-header">
+                                <h3>Signature Cocktail Ice Cream</h3>
+                                <button class="favorite-btn" onclick="toggleFavorite(this)">❤</button>
+                            </div>
+                            <p>Category: Dessert • 10 mins</p>
+                            <a href="recipe-detail.html?id=cocktail-icecream" class="btn">View Recipe</a>
+                        </div>
+                    </div>
+            
+                    <div class="card" id="hot-fudge-sundae">
+                        <img src="https://images.pexels.com/photos/1352296/pexels-photo-1352296.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Hot Fudge Sundae">                            
+                        <div class="card-content">
+                            <div class="card-header">
+                                <h3>Classic Hot Fudge Sundae</h3>
+                                <button class="favorite-btn" onclick="toggleFavorite(this)">❤</button>
+                            </div>
+                            <p>Category: Dessert • 15 mins</p>
+                            <a href="recipe-detail.html?id=hot-fudge-sundae" class="btn">View Recipe</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="drinks" class="category-section">
+                <div class="section-header">
+                    <h3>Signature Drinks</h3>
+                    <p>Crafted by our in-house mixologists.</p>
+                </div>
+                <div class="recipe-grid">
+                    <div class="card" id="sprite-mojito">
+                        <img src="https://images.pexels.com/photos/4021983/pexels-photo-4021983.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Sprite Mojito">
+                        <div class="card-content">
+                            <div class="card-header">
+                                <h3>Grand Sprite Mojito</h3>
+                                <button class="favorite-btn" onclick="toggleFavorite(this)">❤</button>
+                            </div>
+                            <p>Category: Drinks • 5 mins</p>
+                            <a href="recipe-detail.html?id=sprite-mojito" class="btn">View Recipe</a>
+                        </div>
+                    </div>
+            
+                    <div class="card" id="wine">
+                        <img src="https://images.pexels.com/photos/290316/pexels-photo-290316.jpeg?auto=compress&cs=tinysrgb&w=800" alt="House Wine">
+                        <div class="card-content">
+                            <div class="card-header">
+                                <h3>House Selection Wine</h3>
+                                <button class="favorite-btn" onclick="toggleFavorite(this)">❤</button>
+                            </div>
+                            <p>Category: Drinks • 2 mins</p>
+                            <a href="recipe-detail.html?id=wine" class="btn">View Recipe</a>
+                        </div>
+                    </div>
+            
+                    <div class="card" id="pepsi">
+                        <img src="https://images.pexels.com/photos/1292294/pexels-photo-1292294.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Pepsi">
+                        <div class="card-content">
+                            <div class="card-header">
+                                <h3>Classic Pepsi</h3>
+                                <button class="favorite-btn" onclick="toggleFavorite(this)">❤</button>
+                            </div>
+                            <p>Category: Drinks • 2 mins</p>
+                            <a href="recipe-detail.html?id=pepsi" class="btn">View Recipe</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="shakes" class="category-section">
+                <div class="section-header">
+                    <h3>Shakes & Smoothies</h3>
+                    <p>Chilled, creamy, and refreshing.</p>
+                </div>
+                <div class="recipe-grid">
+                    <div class="card" id="strawberry-smoothie">
+                        <img src="https://images.pexels.com/photos/103566/pexels-photo-103566.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Strawberry Smoothie">
+                        <div class="card-content">
+                            <div class="card-header">
+                                <h3>Sensational Strawberry</h3>
+                                <button class="favorite-btn" onclick="toggleFavorite(this)">❤</button>
+                            </div>
+                            <p>Category: Shakes • 8 mins</p>
+                            <a href="recipe-detail.html?id=strawberry-smoothie" class="btn">View Recipe</a>
+                        </div>
+                    </div>
+            
+                    <div class="card" id="cookies-cream">
+                        <img src="https://images.pexels.com/photos/3727250/pexels-photo-3727250.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Cookies and Cream">
+                        <div class="card-content">
+                            <div class="card-header">
+                                <h3>Cookies & Cream Shake</h3>
+                                <button class="favorite-btn" onclick="toggleFavorite(this)">❤</button>
+                            </div>
+                            <p>Category: Shakes • 10 mins</p>
+                            <a href="recipe-detail.html?id=cookies-cream" class="btn">View Recipe</a>
+                        </div>
+                    </div>
+            
+                    <div class="card" id="vanilla-shake">
+                        <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&q=80&w=800" alt="Vanilla Shake">
+                        <div class="card-content">
+                            <div class="card-header">
+                                <h3>Madagascar Vanilla Shake</h3>
+                                <button class="favorite-btn" onclick="toggleFavorite(this)">❤</button>
+                            </div>
+                            <p>Category: Shakes • 5 mins</p>
+                            <a href="recipe-detail.html?id=vanilla-shake" class="btn">View Recipe</a>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+        </main>       
+        
+        <footer class="main-footer">
+            <p>&copy; 2025 Grand Hotel | All Rights Reserved.</p>
+        </footer>
+
+    </body>
+</html>

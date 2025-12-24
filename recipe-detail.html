@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Details | Grand Hotel</title>
+    <link rel="icon" href="assets/logo-grand-hotel.jpg" type="image/x-icon">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Grand Hotel <span>Kitchen</span></div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="submit-recipe.html">Submit-Recipe</a></li> 
+                <li><a href="auth.html">Account</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="recipe-container">
+        <div class="recipe-hero-card">
+            <img src="" id="recipe-image" alt="Dish Image" class="main-recipe-img">
+            <div class="recipe-overlay">
+                <h1 id="recipe-title">Loading...</h1>
+                <div class="recipe-stats">
+                    <span><i class="far fa-clock"></i> <span id="recipe-time">--</span></span>
+                    <span><i class="fas fa-utensils"></i> <span id="recipe-serves">--</span></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="recipe-details-grid">
+            <section class="ing-box">
+                <h2><i class="fas fa-shopping-basket"></i> Ingredients</h2>
+                <ul id="ingredients-list">
+                    </ul>
+            </section>
+
+            <section class="inst-box">
+                <h2><i class="fas fa-utensils"></i> Cooking Steps</h2>
+                <ol id="instructions-list">
+                    </ol>
+            </section>
+        </div>
+        
+        <div style="text-align: center; margin: 20px 0;">
+            <button onclick="window.print()" class="btn print-btn">
+                <i class="fas fa-print"></i> Print Recipe
+            </button>
+        </div>
+
+        <section class="recipe-interactions">
+            <div class="comment-section">
+                <div class="form-toggle">
+                    <h3>Rate this Recipe</h3>
+                    <div class="star-rating">
+                        <span onclick="rateRecipe(5)">★</span>
+                        <span onclick="rateRecipe(4)">★</span>
+                        <span onclick="rateRecipe(3)">★</span>
+                        <span onclick="rateRecipe(2)">★</span>
+                        <span onclick="rateRecipe(1)">★</span>
+                    </div>
+                    <p id="ratingStatus">Click a star to rate!</p>
+                </div>
+            </div>
+            <hr>
+
+            <div class="comment-section">
+                
+                
+                <form id="commentForm" onsubmit="addComment(event)">
+                    <div class="form-toggle">
+                        <h3>Guest Comments</h3>
+                        <div id="commentList">
+                            <p class="no-comments">No comments yet. Be the first to review!</p>
+                        </div>
+                        <input type="text" id="userName" placeholder="Your Name" required><br>
+                        <textarea id="userComment" placeholder="Share your thoughts on this dish..." required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Post Comment</button>
+                </form>
+            </div>
+        </section>
+
+        <div style="text-align: center; margin: 40px 0;">
+            <a href="categories.html" class="btn">Return to Categories</a>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2025 Grand Hotel | All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

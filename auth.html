@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grand Hotel | Kitchen Account</title>
+    <link rel="icon" href="assets/logo-grand-hotel.jpg" type="image/x-icon">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Auth Page Styles (Keeping your excellent design) */
+        .auth-container {
+            min-height: 80vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #f4f1ea; 
+            padding: 20px;
+        }
+        
+        .auth-box {
+            background: white;
+            width: 100%;
+            max-width: 400px;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            border-top: 5px solid #d4af37; 
+        }
+        
+        .form-toggle {
+            display: flex;
+            margin-bottom: 30px;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        .form-toggle button {
+            flex: 1;
+            padding: 10px;
+            border: none;
+            background: none;
+            cursor: pointer;
+            font-weight: bold;
+            color: #777;
+            transition: 0.3s;
+        }
+        
+        .form-toggle button.active {
+            color: #2c3e50;
+            border-bottom: 3px solid #d4af37;
+        }
+        
+        .auth-form h2 {
+            margin-bottom: 5px;
+            color: #2c3e50;
+        }
+        
+        .auth-form p {
+            font-size: 0.9rem;
+            color: #777;
+            margin-bottom: 25px;
+        }
+        
+        .input-group {
+            margin-bottom: 20px;
+            text-align: left;
+        }
+        
+        .input-group label {
+            display: block;
+            font-size: 0.85rem;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        
+        .input-group input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            outline: none;
+        }
+        
+        .submit-btn {
+            width: 100%;
+            padding: 15px;
+            background: #2c3e50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        
+        .submit-btn:hover {
+            background: #d4af37;
+        }
+        
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Grand Hotel <span>Kitchen</span></div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="auth-container">
+        <div class="auth-box">
+            <div class="form-toggle">
+                <button id="loginBtn" class="active" onclick="showLogin()">Login</button>
+                <button id="signupBtn" onclick="showSignup()">Sign Up</button>
+            </div>
+    
+            <form id="loginForm" class="auth-form" onsubmit="handleAuth(event)">
+                <h2>Welcome Back</h2>
+                <p>Access your favorite hotel recipes.</p>
+                <div class="input-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="name@gmail.com" required>
+                </div>
+                <div class="input-group">
+                    <label>Password</label>
+                    <input type="password" placeholder="••••••••" required>
+                </div>
+                <button type="submit" class="submit-btn">Login to Kitchen</button>
+            </form>
+    
+            <form id="signupForm" class="auth-form hidden" onsubmit="handleAuth(event)">
+                <h2>Join the Kitchen</h2>
+                <p>Create an account to save and submit recipes.</p>
+                <div class="input-group">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Your Name" required>
+                </div>
+                <div class="input-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="name@gmail.com" required>
+                </div>
+                <div class="input-group">
+                    <label>Create Password</label>
+                    <input type="password" placeholder="••••••••" required>
+                </div>
+                <button type="submit" class="submit-btn">Create Account</button>
+            </form>
+        </div>
+    </main>
+
+    <script>
+        // Toggle Logic
+        const loginForm = document.getElementById('loginForm');
+        const signupForm = document.getElementById('signupForm');
+        const loginBtn = document.getElementById('loginBtn');
+        const signupBtn = document.getElementById('signupBtn');
+
+        function showLogin() {
+            loginForm.classList.remove('hidden');
+            signupForm.classList.add('hidden');
+            loginBtn.classList.add('active');
+            signupBtn.classList.remove('active');
+        }
+
+        function showSignup() {
+            signupForm.classList.remove('hidden');
+            loginForm.classList.add('hidden');
+            signupBtn.classList.add('active');
+            loginBtn.classList.remove('active');
+        }
+
+        // Handle Form Submission (Front-end only)
+        function handleAuth(event) {
+            event.preventDefault();
+            alert("Success! Welcome to the Grand Hotel Kitchen.");
+            window.location.href = "categories.html"; // Redirect to categories after "Login"
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+{
+
+    "veg-soup": 
+    {
+      "title": "Grand Vegetable Soup",
+      "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=500&q=60",
+      "time": "20 Mins",
+      "serves": "2 People",
+      "ingredients": ["Mixed Vegetables", "Vegetable Stock", "Ginger-Garlic Paste", "Salt & Pepper"],
+      "steps": ["Wash and chop all vegetables.", "Sauté ginger-garlic paste in a pot.", "Add veggies and stock, then simmer for 15 mins.", "Season and serve hot."]
+    },
+
+    "french-fries": 
+    {
+      "title": "Triple-Cooked Fries",
+      "image": "https://images.pexels.com/photos/1583884/pexels-photo-1583884.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "time": "15 Mins",
+      "serves": "2 People",
+      "ingredients": ["Russet Potatoes", "Sea Salt", "Vegetable Oil", "Rosemary"],
+      "steps": ["Slice potatoes into uniform strips.", "Soak in cold water for 30 mins.", "Fry at 160°C until soft, then at 190°C until golden.", "Toss with salt and serve."]
+    },
+
+    "paneer-tikka": 
+    {
+      "title": "Clay Oven Paneer Tikka",
+      "image": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=800&q=80",
+      "time": "30 Mins",
+      "serves": "2 People",
+      "ingredients": ["Paneer Cubes", "Greek Yogurt", "Kashmiri Mirch", "Bell Peppers"],
+      "steps": ["Mix yogurt with spices.", "Coat paneer and veggies.", "Skewer and grill for 12 mins.", "Garnish with lemon."]
+    },
+
+    "bruschetta": 
+    {
+      "title": "Tomato Basil Bruschetta",
+      "image": "https://images.unsplash.com/photo-1506280754576-f6fa8a873550?auto=format&fit=crop&w=800&q=80",
+      "time": "15 Mins",
+      "serves": "3 People",
+      "ingredients": ["Baguette", "Cherry Tomatoes", "Fresh Basil", "Garlic"],
+      "steps": ["Toast bread slices.", "Mix chopped tomatoes with basil and garlic.", "Spoon onto bread.", "Drizzle with balsamic glaze."]
+    },
+
+    "roast-chicken": 
+    {
+      "title": "Herb-Roasted Chicken",
+      "image": "https://images.pexels.com/photos/2338407/pexels-photo-2338407.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "time": "1h 15m",
+      "serves": "4 People",
+      "ingredients": ["Whole Chicken", "Rosemary", "Butter", "Lemon"],
+      "steps": ["Rub chicken with herb butter.", "Roast at 200°C for 60 mins.", "Rest before carving."]
+    },
+
+    "veg-biryani": 
+    {
+      "title": "Royal Veg Biryani",
+      "image": "https://images.pexels.com/photos/7394819/pexels-photo-7394819.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "time": "45 Mins",
+      "serves": "3 People",
+      "ingredients": ["Basmati Rice", "Veggies", "Biryani Spices", "Saffron"],
+      "steps": ["Boil rice with spices.", "Cook veggie gravy.", "Layer rice and gravy.", "Steam on low heat for 20 mins."]
+    },
+
+    "choco-lava": 
+    {
+      "title": "Molten Choco Lava Cake",
+      "image": "https://images.unsplash.com/photo-1624353365286-3f8d62daad51?auto=format&fit=crop&w=800&q=80",
+      "time": "20 Mins",
+      "serves": "1 Person",
+      "ingredients": ["Dark Chocolate", "Butter", "Eggs", "Flour"],
+      "steps": ["Melt chocolate and butter.", "Whisk eggs/sugar, fold in chocolate.", "Bake at 200°C for 12 mins."]
+    },
+
+    "cocktail-icecream": 
+    {
+      "title": "Signature Cocktail Ice Cream",
+      "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=800&q=80",
+      "time": "10 Mins",
+      "serves": "1 Person",
+      "ingredients": ["Vanilla Ice Cream", "Fruit Compote", "Waffle Crumbles"],
+      "steps": ["Scoop ice cream into glass.", "Add fruit layers.", "Top with crumbles."]
+    },
+
+    "hot-fudge-sundae": 
+    {
+      "title": "Classic Hot Fudge Sundae",
+      "image": "https://images.pexels.com/photos/1352296/pexels-photo-1352296.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "time": "15 Mins",
+      "serves": "1 Person",
+      "ingredients": ["Ice Cream", "Hot Fudge", "Whipped Cream"],
+      "steps": ["Scoop ice cream.", "Pour hot fudge.", "Add cream and nuts."]
+    },
+
+    "sprite-mojito": 
+    {
+      "title": "Grand Sprite Mojito",
+      "image": "https://images.pexels.com/photos/4021983/pexels-photo-4021983.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "time": "5 Mins",
+      "serves": "1 Person",
+      "ingredients": ["Sprite", "Mint", "Lime", "Ice"],
+      "steps": ["Muddle lime and mint.", "Add ice.", "Top with Sprite."]
+    },
+
+    "wine": 
+    {
+      "title": "House Selection Wine",
+      "image": "https://images.pexels.com/photos/290316/pexels-photo-290316.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "time": "2 Mins",
+      "serves": "1 Person",
+      "ingredients": ["Red/White Grapes"],
+      "steps": ["Chill to temperature.", "Pour into glass.", "Aerate before serving."]
+    },
+
+    "pepsi": 
+    {
+      "title": "Classic Pepsi",
+      "image": "https://images.pexels.com/photos/1292294/pexels-photo-1292294.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "time": "2 Mins",
+      "serves": "1 Person",
+      "ingredients": ["Pepsi", "Ice", "Lemon"],
+      "steps": ["Fill glass with ice.", "Pour Pepsi.", "Garnish with lemon."]
+    },
+
+    "strawberry-smoothie": 
+    {
+      "title": "Sensational Strawberry",
+      "image": "https://images.pexels.com/photos/103566/pexels-photo-103566.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "time": "8 Mins",
+      "serves": "1 Person",
+      "ingredients": ["Strawberries", "Yogurt", "Honey"],
+      "steps": ["Clean berries.", "Blend all ingredients.", "Serve chilled."]
+    },
+
+    "cookies-cream": 
+    {
+      "title": "Cookies & Cream Shake",
+      "image": "https://images.pexels.com/photos/3727250/pexels-photo-3727250.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "time": "10 Mins",
+      "serves": "1 Person",
+      "ingredients": ["Cookies", "Ice Cream", "Milk"],
+      "steps": ["Crush cookies.", "Blend with milk and ice cream.", "Top with crumbs."]
+    },
+
+    "vanilla-shake": 
+    {
+      "title": "Madagascar Vanilla Shake",
+      "image": "https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&q=80&w=800",
+      "time": "5 Mins",
+      "serves": "1 Person",
+      "ingredients": ["Vanilla Ice Cream", "Milk", "Extract"],
+      "steps": ["Combine in blender.", "Blend until smooth.", "Top with whipped cream."]
+    }
+    
+}

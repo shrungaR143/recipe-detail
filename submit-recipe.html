@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="assets/logo-grand-hotel.jpg" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <script src="script.js" defer></script>
+    <title>Grand Hotel | Submit Recipe</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Grand Hotel <span>Kitchen</span></div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="categories.html">Categories</a></li>
+                <li><a href="auth.html">Account</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="submit-container">
+        <div class="form-card">
+            <h2>Share Your Masterpiece</h2>
+            <p>Contribute your signature dish to the Grand Hotel collection.</p>
+            
+            <form id="recipeSubmitForm" onsubmit="handleSubmission(event)">
+                <div class="input-group">
+                    <label>Recipe Title</label>
+                    <input type="text" placeholder="e.g. Truffle Pasta" required>
+                </div>
+                <div class="input-group">
+                    <label>Category</label>
+                    <select required>
+                        <option value="starters">Starters</option>
+                        <option value="appetizers">Appetizers</option>
+                        <option value="main">Main Course</option>
+                        <option value="dessert">Desserts</option>
+                        <option value="drinks">Drinks</option>
+                        <option value="shakes">Shakes and Smoothies</option>
+                    </select>
+                </div>
+                <div class="input-group">
+                    <label>Ingredients (One per line)</label>
+                    <textarea rows="5" placeholder="2 cups Flour&#10;1 tsp Salt..." required></textarea>
+                </div>
+                <div class="input-group">
+                    <label>Preparation Steps</label>
+                    <textarea rows="5" placeholder="1. Boil water...&#10;2. Add pasta..." required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Submit to Chef</button>
+            </form>
+        </div>
+    </main>
+
+    <script>
+        function handleSubmission(event) {
+            event.preventDefault();
+            alert("Recipe submitted successfully! Our Executive Chef will review it soon.");
+            window.location.href = "categories.html";
+        }
+    </script>
+</body>
+</html>
